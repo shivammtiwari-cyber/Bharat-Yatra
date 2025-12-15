@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bharat Yatra: Explore the 28 States of India</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .state-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .state-card {
+            background-color: #f7f7f7; 
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 15px;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .state-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+            background-color: #e9f5ff;
+        }
+
+        .state-card h3 {
+            margin-top: 0;
+            color: #1a73e8;
+            font-size: 1.2em;
+        }
+
+        .state-card a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            display: block;
+        }
+
+        .region-heading {
+            margin-top: 40px;
+            text-align: center;
+            margin-bottom: 10px;
+            color: #d93025;
+            border-bottom: 2px solid #d93025;
+            padding-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Bharat Yatra: A Grand Tour of India</div>
+            <ul>
+                <li><a href="#north">North</a></li>
+                <li><a href="#south">South</a></li>
+                <li><a href="#east">East & Northeast</a></li>
+                <li><a href="#west">West & Central</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero">
+            <h1>Discover the 28 States of Incredible India</h1>
+            <p>Click on any state to explore its must-visit places, culture, and signature cuisine!</p>
+            <p>***</p>
+        </div>
+
+        <h2 id="north" class="region-heading">🏔️ North Indian States (The Himalayas & Plains)</h2>
+        <div class="state-grid">
+            <div class="state-card"><a href="himachal-pradesh.html"><h3>Himachal Pradesh</h3><p>The Land of Snow and Adventure</p></a></div>
+            <div class="state-card"><a href="uttarakhand.html"><h3>Uttarakhand</h3><p>Devbhumi: The Land of the Gods</p></a></div>
+            <div class="state-card"><a href="punjab.html"><h3>Punjab</h3><p>The Land of Five Rivers and Prosperity</p></a></div>
+            <div class="state-card"><a href="haryana.html"><h3>Haryana</h3><p>The Agricultural Heartland and Abode of God</p></a></div>
+            <div class="state-card"><a href="uttar-pradesh.html"><h3>Uttar Pradesh</h3><p>Land of the Taj and Ancient Cities</p></a></div>
+            <div class="state-card"><a href="rajasthan.html"><h3>Rajasthan</h3><p>The Land of Kings and Desert Forts</p></a></div>
+        </div>
+
+        <h2 id="west" class="region-heading">🏜️ West & Central India (Coastlines, Caves & Forests)</h2>
+        <div class="state-grid">
+            <div class="state-card"><a href="maharashtra.html"><h3>Maharashtra</h3><p>Gateway of India and Maratha History</p></a></div>
+            <div class="state-card"><a href="goa.html"><h3>Goa</h3><p>The Pearl of the Orient and Beach Paradise</p></a></div>
+            <div class="state-card"><a href="gujarat.html"><h3>Gujarat</h3><p>The Land of Legends and Lions</p></a></div>
+            <div class="state-card"><a href="madhya-pradesh.html"><h3>Madhya Pradesh</h3><p>The Heart of India and Tiger State</p></a></div>
+            <div class="state-card"><a href="chhattisgarh.html"><h3>Chhattisgarh</h3><p>The Rice Bowl and Tribal Heart</p></a></div>
+        </div>
+
+        <h2 id="east" class="region-heading">🏞️ East & Northeast India (Hills, Rivers & Delta)</h2>
+        <div class="state-grid">
+            <div class="state-card"><a href="west-bengal.html"><h3>West Bengal</h3><p>The Cultural Capital and Land of the Tiger</p></a></div>
+            <div class="state-card"><a href="odisha.html"><h3>Odisha</h3><p>The Soul of India and Land of Temples</p></a></div>
+            <div class="state-card"><a href="jharkhand.html"><h3>Jharkhand</h3><p>The Land of Forests and Minerals</p></a></div>
+            <div class="state-card"><a href="bihar.html"><h3>Bihar</h3><p>Land of Enlightenment and Ancient Kingdoms</p></a></div>
+            <div class="state-card"><a href="sikkim.html"><h3>Sikkim</h3><p>Land of the Mystical Kanchenjunga</p></a></div>
+            <div class="state-card"><a href="assam.html"><h3>Assam</h3><p>Gateway to the Northeast and Tea Country</p></a></div>
+            <div class="state-card"><a href="arunachal-pradesh.html"><h3>Arunachal Pradesh</h3><p>The Land of the Dawn-Lit Mountains</p></a></div>
+            <div class="state-card"><a href="nagaland.html"><h3>Nagaland</h3><p>The Land of Festivals and Warrior Tribes</p></a></div>
+            <div class="state-card"><a href="manipur.html"><h3>Manipur</h3><p>The Jewel Land and Land of Polo</p></a></div>
+            <div class="state-card"><a href="mizoram.html"><h3>Mizoram</h3><p>Land of the Hill People and Blue Mountains</p></a></div>
+            <div class="state-card"><a href="meghalaya.html"><h3>Meghalaya</h3><p>The Abode of Clouds and Root Bridges</p></a></div>
+            <div class="state-card"><a href="tripura.html"><h3>Tripura</h3><p>Land of the Fourteen Gods and Palaces</p></a></div>
+        </div>
+
+        <h2 id="south" class="region-heading">🌴 South Indian States (Temple Architecture & Tech)</h2>
+        <div class="state-grid">
+            <div class="state-card"><a href="kerala.html"><h3>Kerala</h3><p>God's Own Country and Backwater Paradise</p></a></div>
+            <div class="state-card"><a href="tamil-nadu.html"><h3>Tamil Nadu</h3><p>Land of Temples and Dravidian Culture</p></a></div>
+            <div class="state-card"><a href="karnataka.html"><h3>Karnataka</h3><p>The Silicon Valley and Land of Heritage</p></a></div>
+            <div class="state-card"><a href="telangana.html"><h3>Telangana</h3><p>The Pearl City and IT Hub</p></a></div>
+            <div class="state-card"><a href="andhra-pradesh.html"><h3>Andhra Pradesh</h3><p>The Kohinoor of India and Rice Bowl</p></a></div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Bharat Yatra: Your complete guide to the rich diversity of India. All 28 states covered.</p>
+    </footer>
+</body>
+</html>
